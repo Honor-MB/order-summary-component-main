@@ -39,7 +39,8 @@ html
 
     /*----------- FONT FAMILY */
 
-    --ff: "Outfit", sans-serif;
+    --ff: "Red Hat Display", sans-serif;
+
 }
 
 body
@@ -50,6 +51,7 @@ body
     place-content: center;
     background-color: var(--Blue-100);
     color: var(--Gray-600);
+    font-weight: 500;
 }
 
 .card__container
@@ -79,7 +81,7 @@ body
 {
     font-size: 2.2rem;
     color: var(--Blue-950);
-    font-weight: 700;
+    font-weight: 900;
 }
 
 .order__rapper
@@ -96,13 +98,13 @@ body
 .plan__bold
 {
     color: var(--Blue-950);
-    font-weight: 700;
+    font-weight: 900;
 }
 
 .change__order
 {
     color: var(--Blue-700);
-    font-weight: 500;
+    font-weight: 700;
 }
 .change__order:active
 {
@@ -115,7 +117,7 @@ body
     border: none;
     border-radius: 1rem;
     padding: 1.5rem;
-    font-weight: 700;
+    font-weight: 900;
 }
 
 .btn__proceed
